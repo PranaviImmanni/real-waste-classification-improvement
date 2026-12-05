@@ -18,6 +18,8 @@ The data is organized into training, validation, and test folders. The project u
 
 The dataset is not included in this repository because of its size. Download it from UCI and place it in the expected dataset folders before running the scripts.
 
+The modified dataset and trained model files are available in the project [Google Drive folder](https://drive.google.com/drive/folders/1YrSVJm1VJQ95-sAHUx8hAx8vFj6nAgMz?usp=sharing).
+
 ## Repository Contents
 
 ```text
