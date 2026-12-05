@@ -4,10 +4,7 @@ This project investigates whether targeted oversampling and image augmentation c
 
 ## Project Overview
 
-The project uses transfer learning with two convolutional neural networks:
-
-- DenseNet121
-- InceptionV3
+The project uses transfer learning with the InceptionV3 convolutional neural network.
 
 The models classify images into nine categories: cardboard, food organics, glass, metal, miscellaneous trash, paper, plastic, textile trash, and vegetation.
 
@@ -25,17 +22,12 @@ The dataset is not included in this repository because of its size. Download it 
 
 ```text
 .
-├── InceptionV3.py
-├── RealWastePreprocessing.py
-├── run_densenet121.py
+├── README.md
 └── notebooks/
     ├── InceptionV3_Final_Report.ipynb
     └── Trash_Augmentation_And_Inception_Training.ipynb
 ```
 
-- `RealWastePreprocessing.py` prepares the dataset, creates the data split, and applies preprocessing and augmentation.
-- `InceptionV3.py` builds and trains the InceptionV3 transfer-learning model in three stages: fully connected training and two feature-extraction fine-tuning stages.
-- `run_densenet121.py` contains the DenseNet121 training workflow.
 - `InceptionV3_Final_Report.ipynb` contains the final InceptionV3 analysis and reported results.
 - `Trash_Augmentation_And_Inception_Training.ipynb` contains the augmentation and InceptionV3 training workflow.
 
@@ -46,7 +38,6 @@ Models are evaluated using:
 - Accuracy
 - Precision
 - Recall
-- F1-score
 - Class-specific results
 - Confusion matrices
 
